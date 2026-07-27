@@ -1,6 +1,6 @@
-com/example/springidp/HealthController.class
 com/idp/demo/controller/AuthController.class
 com/idp/demo/model/User.class
+com/example/spring/HealthController.class
 com/idp/demo/dto/AuthDTOs$RefreshRequest.class
 com/idp/demo/repository/UserRepository.class
 com/idp/demo/config/SecurityConfig.class

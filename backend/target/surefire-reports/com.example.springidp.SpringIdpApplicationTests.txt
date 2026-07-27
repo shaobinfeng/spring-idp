@@ -1,16 +1,4 @@
 -------------------------------------------------------------------------------
 Test set: com.example.springidp.SpringIdpApplicationTests
 -------------------------------------------------------------------------------
-Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 6.752 s <<< FAILURE! -- in com.example.springidp.SpringIdpApplicationTests
-com.example.springidp.SpringIdpApplicationTests.healthEndpointReturnsUp -- Time elapsed: 1.951 s <<< FAILURE!
-java.lang.AssertionError: 
-
-Expecting actual:
-  "{"timestamp":"2026-07-27T01:16:40.329+00:00","status":404,"error":"Not Found","path":"/api/health"}"
-to contain:
-  "UP" 
-	at com.example.springidp.SpringIdpApplicationTests.healthEndpointReturnsUp(SpringIdpApplicationTests.java:20)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.869 s -- in com.example.springidp.SpringIdpApplicationTests
